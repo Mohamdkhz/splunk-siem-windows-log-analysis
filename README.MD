@@ -312,6 +312,6 @@ The infrastructure created in this repository will be extended with:
 
 # Author
 
-**MoHAMMAD Khazaee**
+**Mohammad Khazaee**
 
 Cybersecurity Portfolio
